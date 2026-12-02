@@ -119,10 +119,27 @@ background-color: #262827;
     height: 80vh;
 }
 .bgimage{
-width: 50%;
+width: 60%;
 height: 100%;
 background-image: url(coffeebgimage.jpg);
 background-repeat: no-repeat;
 background-size: cover;
 background-position: right;
+}
+.remember{
+    box-sizing: border-box;
+}
+.verysmall{
+    padding-left: 45px;
+    font-size: 0.7rem;
+}
+.liness{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.line1,.line2{
+width: 200px;
+height: 2px;
+background-color: aquamarine;
 }
