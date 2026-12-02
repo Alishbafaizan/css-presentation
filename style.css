@@ -1,0 +1,128 @@
+:root{
+    --green:#366B5B;
+    --black:#090A0A;
+    --white:#DFE0E0;
+}
+html{
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+.navbar-brand{
+    font-family: 'Times New Roman', Times, serif;
+}
+.phone{
+background-color: #262827;
+}
+.phone>a{
+    text-decoration: none;
+    color: var(--white);
+}
+.intro{
+    height: 480px;
+    /* background-color: aquamarine; */
+}
+.small{
+    font-size: 1.5rem;
+    height:0;
+    font-family: 'Times New Roman', Times, serif;
+}
+.large,.large-2{
+    height: 40%;
+    letter-spacing:10px;
+        /* background-color: aqua; */
+    font-size: 10rem;
+    font-family: serif;
+}
+.card{
+    width: 320px;
+}
+.card1{
+    width: 400px;
+}
+.card21{
+    width: 312px;
+    height: 240px;
+    border-radius: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(https://preview.themewagon.com/Lounge/images/gallery/large/l-gallery-01.jpg);
+}
+.card22{
+    width: 312px;
+    height: 240px;
+    border-radius: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(https://preview.themewagon.com/Lounge/images/gallery/large/l-gallery-02.jpg);
+}
+.card23{
+    width: 312px;
+    height: 240px;
+    border-radius: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(https://preview.themewagon.com/Lounge/images/gallery/large/l-gallery-03.jpg);
+}
+.card24{
+    width: 312px;
+    height: 240px;
+    border-radius: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(https://preview.themewagon.com/Lounge/images/gallery/large/l-gallery-04.jpg);
+}
+.card25{
+    width: 312px;
+    height: 240px;
+    border-radius: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(https://preview.themewagon.com/Lounge/images/gallery/large/l-gallery-05.jpg);
+}
+.card26{
+    width: 312px;
+    height: 240px;
+    border-radius: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(https://preview.themewagon.com/Lounge/images/gallery/large/l-gallery-06.jpg);
+}
+.card27{
+    width: 312px;
+    height: 240px;
+    border-radius: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(https://preview.themewagon.com/Lounge/images/gallery/large/l-gallery-07.jpg);
+}
+.card28{
+    width: 312px;
+    height: 240px;
+    border-radius: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(https://preview.themewagon.com/Lounge/images/gallery/large/l-gallery-08.jpg);
+}
+.card21:hover,.card22:hover,.card23:hover,.card24:hover,.card25:hover,.card26:hover,.card27:hover,.card28:hover{
+    background-color:rgba(0, 0, 0, 0.241); 
+     background-blend-mode: multiply;
+}
+.card2>img{
+    width: 100%;
+    height: 100%;
+}
+.card1>p,.card1>span{
+    font-size: 1.3rem;
+}
+.loginpage{
+    width: 100%;
+    height: 80vh;
+}
+.bgimage{
+width: 50%;
+height: 100%;
+background-image: url(coffeebgimage.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: right;
+}
