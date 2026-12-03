@@ -1,0 +1,34 @@
+
+@keyframes navbar{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+.loungenav{
+    animation-name: navbar;
+    animation-duration: 5s;
+    amimation-delay: 25s;
+}
+ .intro{
+    animation-name: navbar;
+    animation-duration: 5s;
+    amimation-delay: 15s;
+ }
+.cardss{
+    animation-name: navbar;
+    animation-duration: 5s;
+    amimation-delay: 5s;
+}
+.imageofcard{
+    animation-name: navbar;
+    animation-duration: 5s;
+    amimation-delay: 10s;
+}
+.textofcard{
+    animation-name: navbar;
+    animation-duration: 5s;
+    amimation-delay: 20s;
+}

@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Molle:ital@1&display=swap');
+
 :root{
     --green:#366B5B;
     --black:#090A0A;
@@ -132,6 +134,7 @@ background-position: right;
 .verysmall{
     padding-left: 45px;
     font-size: 0.7rem;
+    color: #B17143;
 }
 .liness{
     display: flex;
@@ -141,5 +144,16 @@ background-position: right;
 .line1,.line2{
 width: 200px;
 height: 2px;
-background-color: aquamarine;
+background-color: rgba(125, 116, 116, 0.312);
+}
+.badiheading{
+    font-size: 2.5rem;
+    font-family: "Molle", cursive;
+    color: #B17143;
+}
+.btnnnn{
+background-color: #B17143;
+}
+.badiheading+p{
+    text-align: center;
 }

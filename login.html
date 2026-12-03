@@ -7,6 +7,7 @@
     <title>Lounge presentation</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animation.css">
     <link rel="stylesheet" href="mediaquery.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
@@ -35,10 +36,12 @@
                         <li class="nav-item"><a class=" nav-link" href="gallery.html">Gallery</a></li>
                     </ul>
                     <button type="button" class="phone btn-solid btn-styled">
-                        <svg class="bi me-1" width="1" height="16" aria-hidden="true">
+                        <a href="location.html">
+                            <svg class="bi me-1" width="1" height="16" aria-hidden="true">
                             <i class="fa-solid fa-phone"></i>
                         </svg>
-                        555-111-222-444
+                         555-111-222-444
+                        </a>
                     </button>
                     <button type="button" class="phone btn-solid btn-styled">
                         <a href="login.html">
@@ -54,22 +57,22 @@
     <!-- navbar ended -->
 
     <!-- login started -->
-    <div class="loginpage d-flex gap-10">
-        <div class="bgimage bg-success">
+    <div class="loginpage d-flex border-0 gap-12">
+        <div class="bgimage border-0">
         </div>
         <section class="card" style="max-width: 320px">
-            <h6>Welcome Back</h6>
+            <h6 class="badiheading pt-5 ps-4">Welcome Back!</h6>
             <p>Login to your account</p>
             <div class="input-group mt-3">
                 <span class="input-group-text border-0" id="basic-addon1"><i
                         class="fa-solid fa-user opacity-100"></i></span>
-                <input type="text" class="form-control border-0" placeholder="Email Address" aria-label="Username"
+                <input type="email" class="form-control border-0" placeholder="Email Address" aria-label="Username"
                     aria-describedby="basic-addon1">
             </div>
             <div class="input-group mt-3">
                 <span class="input-group-text border-0" id="basic-addon1"><i
                         class="fa-solid fa-lock opacity-100"></i></span>
-                <input type="text" class="form-control border-0" placeholder="Password" aria-label="Username"
+                <input type="password" class="form-control border-0" placeholder="Password" aria-label="Username"
                     aria-describedby="basic-addon1">
             </div>
             <div class="input-group Remember mt-3 mb-10">
@@ -78,11 +81,11 @@
                     <small class="ps-5 pe-10">Remember Me</small><small class="verysmall ps-10">Forgot Password?</small>
                 </div>
             </div>
-            <button type="button" class=" bg-danger btn-solid btn-styled"><span
-                    class="bg-success">Login</span>
-                <svg class="bi ms-1" width="16" height="16" aria-hidden="true">
+            <button type="button" class=" btn-solid btnnnn btn-styled">
+                <span class="loginn">Login</span>
+                <!-- <svg class="bi" width="16" height="16" aria-hidden="true">
                     <i class="bg-primary fa-solid fa-arrow-right"></i>
-                </svg>
+                </svg> -->
             </button>
             <div class="liness mt-7">
                 <div class="line1"></div>
