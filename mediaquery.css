@@ -1,0 +1,173 @@
+@media screen and (1535px<= width) {
+    .gallerypage {
+        width: 640px;
+        justify-content: center;
+        /* background-color:aquamarine; */
+    }
+    .youraccount{
+        display: none;
+    }
+}
+@media screen and (width>= 1024px) {
+     .youraccount{
+        display: none;
+    }   
+}
+
+@media screen and (1024px>= width) {
+
+    .large,
+    .large-2 {
+        font-size: 8rem;
+        /* background-color: aqua; */
+    }
+
+    .intropage {
+        display: grid;
+        grid-template-rows: repeat(2, 1fr);
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card1 {
+        position: relative;
+        bottom: 200px
+    }
+
+    .gallerypage {
+        width: 640px;
+        justify-content: center;
+        /* background-color:aquamarine; */
+    }
+
+    .cardi {
+        width: 250px;
+        height: 160px
+    }
+
+    .loginpage {
+        margin: 0 auto;
+        /* background-color: yellow; */
+        width: 90%;
+        justify-content: center;
+    }
+
+    .bgimage {
+        width: 400px;
+        height: 100%;
+    }
+        .youraccount{
+        display: none;
+    }
+}
+
+@media screen and (865px>=width) {
+
+    .loginpage {
+        margin: 0 auto;
+        /* background-color: yellow; */
+        width: 95%;
+        justify-content: center;
+    }
+
+    .bgimage {
+        background-position: center;
+        width: 380px;
+        height: 100%;
+    }
+        .youraccount{
+        display: none;
+    }
+}
+
+@media screen and (767px>= width) {
+    .gallerypage {
+        width: 520px;
+        justify-content: center;
+        /* background-color:aqua; */
+    }
+    .loginpage{
+        display: block;
+        height: auto;
+    }
+    .bgimage{
+        position: absolute;
+        top:550px;
+        right: 0;
+        width: 100%;
+        height: 200px;
+    }
+        .youraccount{
+        display:inline;
+        position: absolute;
+        right: 0;
+        font-size: 3rem;
+        width: 250px;
+        /* background-color: aqua; */
+        top: 200px;
+    }
+}
+
+@media screen and (645px>= width) {
+    .gallerypage {
+        width: 410px;
+        justify-content: center;
+        /* background-color:aqua; */
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cardi {
+        width: 200px;
+        height: 150px
+    }
+            .youraccount{
+        display:inline;
+        position: absolute;
+        font-size: 3rem;
+        width: 200px;
+        /* background-color: aqua; */
+        top: 200px;
+    }
+}
+@media screen and (548px>= width) {
+.youraccount{
+    display: none;
+}
+.sectioncard{
+    margin: 0 auto;
+}
+}
+
+@media screen and (411px>= width) {
+    .gallerypage {
+        width: 310px;
+        justify-content: center;
+        /* background-color:aqua; */
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cardi {
+        width: 145px;
+        height: 140px
+    }
+
+    .intropage {
+        margin-top: 400px;
+        background-color: aqua;
+    }
+
+    .card1 {
+        position: relative;
+        top: 500px;
+    }
+        .bgimage{
+        display: none;
+    }
+    .sectioncard{
+    margin: 0 auto;
+    width: 90%;
+}
+.verysmall{
+    padding-left: 0px;
+}
+
+}

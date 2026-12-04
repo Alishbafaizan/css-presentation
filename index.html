@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport", initial-scale="1.0">
     <title>Lounge presentation</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
     <link rel="stylesheet" href="style.css">
@@ -16,8 +16,8 @@
 <body>
     <!-- navbar started -->
     <nav class="navbar md:navbar-expand bg-1 fg-2">
-        <div class="container loungenav m-auto mt-3">
-            <a class="navbar-brand fs-2xl" href="#">Lounge.</a>
+        <div class="container mx-auto mt-3">
+            <a class="navbar-brand  fs-2xl" href="#">Lounge.</a>
             <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
                 data-bs-target="#navbarTopDrawer" aria-controls="navbarTopDrawer" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon" aria-hidden="true"></span>
@@ -27,29 +27,30 @@
                     <h5 class="drawer-title" id="navbarTopDrawerLabel">Menu</h5>
                     <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
                 </div>
-                <div class="drawer-body ">
-                    <ul class="navbar-nav  d-flex justify-content-center w-100 text-center me-auto mb-2 md:mb-0">
-                        <li class="nav-item"><a class=" nav-link active" aria-current="page" href="index.html">Intro</a>
-                        </li>
+                <div class="drawer-body d-flex justify-content-between">
+                    <ul class="navbar-nav   d-flex justify-content-center  text-center  mb-2 md:mb-0">
+                        <li class="nav-item"><a class=" nav-link active" aria-current="page" href="index.html">Intro</a></li>
                         <li class="nav-item"><a class=" nav-link" href="about.html">About</a></li>
                         <li class="nav-item"><a class=" nav-link" href="menu.html">Menu</a></li>
                         <li class="nav-item"><a class=" nav-link" href="gallery.html">Gallery</a></li>
                     </ul>
-                    <button type="button" class="phone btn-solid btn-styled">
-                        <a href="location.html">
-                            <svg class="bi me-1" width="1" height="16" aria-hidden="true">
-                            <i class="fa-solid fa-phone"></i>
-                        </svg>
-                         555-111-222-444
-                        </a>
-                    </button>
-                    <button type="button" class="phone btn-solid btn-styled">
-                        <a href="login.html">
-                            <svg class="bi me-1" width="1" height="16" aria-hidden="true">
-                            </svg>
-                            LOGIN
-                        </a>
-                    </button>
+                    <div class="mainbtn d-flex gap-2">
+                        <button type="button" class="phone btn-solid btn-styled">
+                            <a href="location.html">
+                                <svg class="bi me-1" width="1" height="16" aria-hidden="true">
+                                    <i class="fa-solid fa-phone"></i>
+                                </svg>
+                                555-111-222-444
+                            </a>
+                        </button>
+                        <button type="button" class="phone rectlogin btn-solid btn-styled">
+                            <a href="login.html">
+                                <svg class="bi me-1" width="1" height="16" aria-hidden="true">
+                                </svg>
+                                LOGIN
+                            </a>
+                        </button>
+                    </div>
                 </div>
             </dialog>
         </div>
@@ -57,20 +58,22 @@
     <!-- navbar ended -->
 
     <!-- intro page -->
-    <div class="intropage d-flex">
-        <div class="intro   p-10 ">
+    <div class="intropage container mx-auto d-flex justify-content-around pe-100 ps-100">
+        <div class="intro ">
             <div class="small">Welcome to</div>
             <div class="  large position-absolute z-menu m-0 p-0">Lounge</div>
             <div class=" large-2  m-0  p-0 " style="margin-top: 150px;">Cafe</div>
         </div>
-        <div class="card cardss border-0  me-10">
+        <div class="card cardss border-0 ">
             <img class="border-0" src="https://preview.themewagon.com/Lounge/images/intro-pic-primary@2x.jpg"
                 class="card-img" alt="...">
         </div>
         <div class="card border-0  card1">
-            <img class="border-0 imageofcard" src="https://preview.themewagon.com/Lounge/images/intro-pic-secondary@2x.jpg"
-                class="card-img " alt="...">
-            <p class="card-text textofcard mt-10 mb-10 fg-2">Savor moments of bliss with every sip, as our expertly crafted coffees
+            <img class="border-0 imageofcard"
+                src="https://preview.themewagon.com/Lounge/images/intro-pic-secondary@2x.jpg" class="card-img "
+                alt="...">
+            <p class="card-text textofcard mt-10 mb-10 fg-2">Savor moments of bliss with every sip, as our expertly
+                crafted coffees
                 and
                 delectable pastries embrace your senses.</p>
             <span class="textofcard">FB&nbsp; IG&nbsp; PI&nbsp; X

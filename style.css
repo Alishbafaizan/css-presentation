@@ -7,10 +7,15 @@
 }
 html{
     overflow-x: hidden;
-    overflow-y: hidden;
+}
+body{
+    overflow-x: hidden;
 }
 .navbar-brand{
     font-family: 'Times New Roman', Times, serif;
+}
+.loungenav{
+    padding:0px 10px;
 }
 .phone{
 background-color: #262827;
@@ -22,6 +27,12 @@ background-color: #262827;
 .intro{
     height: 480px;
     /* background-color: aquamarine; */
+}
+.navbar-nav{
+    width:90%;
+}
+.mainbtn{
+    /* background-color:aqua; */
 }
 .small{
     font-size: 1.5rem;
@@ -36,15 +47,17 @@ background-color: #262827;
     font-family: serif;
 }
 .card{
-    width: 320px;
+    width:400px
 }
 .card1{
     width: 400px;
+        /* background-color: aqua; */
 }
 .card21{
     width: 312px;
     height: 240px;
     border-radius: 0;
+    /* background-color: #B17143; */
     background-repeat: no-repeat;
     background-size: cover;
     background-image: url(https://preview.themewagon.com/Lounge/images/gallery/large/l-gallery-01.jpg);
@@ -119,6 +132,7 @@ background-color: #262827;
 .loginpage{
     width: 100%;
     height: 80vh;
+    /* background-color: aqua; */
 }
 .bgimage{
 width: 60%;
